@@ -1,3 +1,4 @@
 Welcome to the clicnat-public-v1 wiki!
 
-[Génération des données](gen)
+[Production des données](Production-des-données)
+[Affichage des données](Affichage-des-données)
