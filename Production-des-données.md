@@ -7,6 +7,8 @@ Il y a deux collections, la première ou est stocké des informations sur le tra
 
 La seconde stocke les résultats _especes_presence_communes_data_ qui contient le résultat de bobs_espece->liste_communes_presentes_2() avec le numéro de version en plus.
 
+bobs_espace_commune::index_nombre_especes_par_commune()
+
 # Données sur les mailles
 
 
