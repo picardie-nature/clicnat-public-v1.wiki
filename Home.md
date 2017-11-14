@@ -1,7 +1,7 @@
 # Clicnat Public V1
 
-## Concepts
-- [[Texte de la fiche espèce|concept-texte_fiche_espece]]
+## Elements
+- [[Texte de la fiche espèce|element-texte_fiche_espece]]
 
 # Ancien contenu du Wiki
 
